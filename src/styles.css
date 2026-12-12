@@ -70,78 +70,86 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-lavender: var(--lavender);
+  --color-lilac: var(--lilac);
+  --color-blush: var(--blush);
+  --color-sage: var(--sage);
+  --color-paper: var(--paper);
+  --font-script: "Great Vibes", "Brush Script MT", cursive;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
+  --radius: 1rem;
+
+  /* Pastel floral palette: lavender, periwinkle, blush and soft gold */
+  --background: oklch(0.985 0.008 300);
+  --foreground: oklch(0.34 0.085 285);
+  --paper: oklch(0.995 0.004 300);
+  --card: oklch(0.995 0.004 300);
+  --card-foreground: oklch(0.34 0.085 285);
+  --popover: oklch(0.995 0.004 300);
+  --popover-foreground: oklch(0.34 0.085 285);
+  --primary: oklch(0.46 0.115 290);
+  --primary-foreground: oklch(0.985 0.008 300);
+  --secondary: oklch(0.945 0.03 300);
+  --secondary-foreground: oklch(0.34 0.085 285);
+  --muted: oklch(0.955 0.02 300);
+  --muted-foreground: oklch(0.5 0.06 288);
+  --accent: oklch(0.94 0.035 350);
+  --accent-foreground: oklch(0.34 0.085 285);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --border: oklch(0.9 0.035 300);
+  --input: oklch(0.9 0.035 300);
+  --ring: oklch(0.62 0.1 290);
+
+  --gold: oklch(0.74 0.105 85);
+  --gold-deep: oklch(0.56 0.095 78);
+  --lavender: oklch(0.9 0.05 295);
+  --lilac: oklch(0.8 0.085 300);
+  --blush: oklch(0.93 0.04 5);
+  --sage: oklch(0.6 0.05 130);
+
+  --gradient-page: linear-gradient(
+    180deg,
+    oklch(0.975 0.018 295) 0%,
+    oklch(0.99 0.006 320) 45%,
+    oklch(0.975 0.02 290) 100%
+  );
+  --gradient-veil: radial-gradient(
+    120% 80% at 50% 0%,
+    oklch(0.95 0.04 295) 0%,
+    oklch(0.985 0.012 330) 55%,
+    oklch(0.965 0.028 285) 100%
+  );
+  --gradient-gold: linear-gradient(
+    120deg,
+    oklch(0.56 0.095 78) 0%,
+    oklch(0.8 0.11 88) 45%,
+    oklch(0.6 0.1 78) 100%
+  );
+  --gradient-envelope: linear-gradient(160deg, oklch(0.93 0.04 298) 0%, oklch(0.87 0.06 292) 100%);
+  --gradient-flap: linear-gradient(180deg, oklch(0.9 0.05 296) 0%, oklch(0.84 0.07 290) 100%);
+  --shadow-soft: 0 18px 50px -22px color-mix(in oklab, var(--primary) 45%, transparent);
+  --shadow-card: 0 10px 40px -18px color-mix(in oklab, var(--primary) 35%, transparent);
+
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
-}
-
-.dark {
-  color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+  --sidebar: oklch(0.985 0.008 300);
+  --sidebar-foreground: oklch(0.34 0.085 285);
+  --sidebar-primary: oklch(0.46 0.115 290);
+  --sidebar-primary-foreground: oklch(0.985 0.008 300);
+  --sidebar-accent: oklch(0.945 0.03 300);
+  --sidebar-accent-foreground: oklch(0.34 0.085 285);
+  --sidebar-border: oklch(0.9 0.035 300);
+  --sidebar-ring: oklch(0.62 0.1 290);
 }
 
 @layer base {
@@ -149,8 +157,184 @@
     border-color: var(--color-border);
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+@utility text-gold-foil {
+  background-image: var(--gradient-gold);
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-page {
+  background-image: var(--gradient-page);
+}
+
+@utility bg-veil {
+  background-image: var(--gradient-veil);
+}
+
+@utility bg-gold-foil {
+  background-image: var(--gradient-gold);
+}
+
+@utility bg-envelope {
+  background-image: var(--gradient-envelope);
+}
+
+@utility bg-flap {
+  background-image: var(--gradient-flap);
+}
+
+@utility shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+@utility shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+@utility label-caps {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  font-weight: 400;
+}
+
+/* Gold speckles like the printed card */
+@utility gold-dust {
+  background-image:
+    radial-gradient(circle, color-mix(in oklab, var(--gold) 70%, transparent) 1px, transparent 1.6px),
+    radial-gradient(circle, color-mix(in oklab, var(--gold) 45%, transparent) 1px, transparent 1.4px);
+  background-size:
+    46px 52px,
+    31px 37px;
+  background-position:
+    0 0,
+    17px 23px;
+  mask-image: radial-gradient(60% 60% at 50% 50%, black 0%, transparent 75%);
+}
+
+@keyframes flutter {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(var(--tilt, 0deg));
+  }
+  50% {
+    transform: translate3d(6px, -12px, 0) rotate(calc(var(--tilt, 0deg) + 6deg));
+  }
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes petal-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(var(--drift, 40px), 110vh, 0) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes seal-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--gold) 55%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 14px color-mix(in oklab, var(--gold) 0%, transparent);
+  }
+}
+
+@keyframes ring-draw {
+  from {
+    opacity: 0;
+    transform: scale(0.9) rotate(-25deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@utility animate-flutter {
+  animation: flutter 5s ease-in-out infinite;
+}
+
+@utility animate-sway {
+  animation: sway 6s ease-in-out infinite;
+}
+
+@utility animate-rise {
+  animation: rise-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility animate-seal {
+  animation: seal-pulse 2.4s ease-out infinite;
+}
+
+@utility animate-ring {
+  animation: ring-draw 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility petal {
+  position: absolute;
+  top: 0;
+  width: 14px;
+  height: 18px;
+  border-radius: 80% 0 80% 0;
+  opacity: 0;
+  animation: petal-fall linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .petal {
+    display: none;
   }
 }

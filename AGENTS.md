@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Invitation wording, dates, venues and links live in `src/lib/wedding.ts`; components read from it. Why: one place to correct a detail.
+- Invitation sections are components in `src/components/invitation/`, composed by `src/routes/index.tsx` (single-page site). Why: keeps the route file small.
+- Illustrations are CDN asset pointers in `src/assets/*.asset.json`; transparent WebP for decorations. Why: keeps binaries out of the repo.
+- Colours, gradients, fonts and animations are tokens/utilities in `src/styles.css`; no hard-coded colour classes in components. Why: one pastel theme.
