@@ -1,5 +1,8 @@
 // All invitation wording, dates and links live here so the pages never hard-code them.
 
+
+//invitation detail
+
 export const wedding = {
   bride: "V.S. Shilfa",
   groomPrefix: "Adv.",
